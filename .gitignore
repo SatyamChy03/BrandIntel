@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+brand_profiles/
+data/
+docs/
+CLAUDE.md
+DOCS.md
